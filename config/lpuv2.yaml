@@ -1,0 +1,116 @@
+# LPU v2 default config.
+# Inherits testsim.yaml's DRAM topology / timing, adds LPU-v2 specific
+# fields under "LPU v2 LD path" at the bottom.
+#
+# time interval: 1.25ns
+
+# data precision
+data_pr: 16 # unit: bit
+
+# device level
+ro: 16384
+co: 64
+co_w: 256 # unit: bit
+bg: 4
+ba: 4
+de_pu:
+- 16
+- 8
+de_pu_bf: 2048
+de_pu_inbuf: 16384
+de_pu_bf_rl: 1
+de_pu_bf_wl: 1
+de_pu_w: # pu_parallelism, MM(oh,ow,v)
+- 1
+- 1
+- 16
+de_gb: 16384 # unit: bit, total is 2KB
+de_gb_rl: 1
+de_gb_wl: 1
+
+# rank level: 8 devices (ddr4)
+de: 8
+de_w: 16
+ra_pu: 4 # at most 1 PU per device
+ra_pu_bf: 2048
+ra_pu_bf_rl: 1
+ra_pu_bf_wl: 1
+
+ra_gb: 131072 # unit: bit, = 16 KB
+ra_gb_wl: 1
+
+# channel level
+ra: 1
+
+# system level
+# NOTE: LD path expects ch >= ld_mc_groups * ld_dmc_count * ld_mcs_per_group
+# (= 3*4*5 = 60 by default) to address all MCs as channels[0..59].
+ch: 64
+ch_w: 64
+host_w:
+host_t:
+host_reduce_t:
+
+# Timing config (from gddr6)
+tCCDL: 6
+tCCDS: 4
+tRCDWR: 16
+tRCDRD: 26
+tRP: 26
+tWR: 26
+tRTPL: 4
+tWTRL: 11
+tRTRS: 1
+RL: 24
+WL: 6
+BL: 16
+
+# ── LPU v2 LD path ──────────────────────────────────────────────────────
+# Timing
+dmc_burst_apox: 1   # DMC outbound bus / SRAM write occupation per 32B
+                    # (LPU-internal high-freq domain; distinct from
+                    # burst_apox which is the external DRAM DQ domain)
+
+# Topology (consumed by sim/hw_system.py — LD path)
+ld_fifo_capacity_lines: 16
+ld_chans_per_line:       8   # per-line DRAM 32B chans (= 256B / 32B)
+ld_dmc_count:            4
+ld_mcs_per_group:        5
+ld_mc_groups:            3   # ch = ld_mc_groups * ld_dmc_count * ld_mcs_per_group
+
+# ── LPU v2 ST path ──────────────────────────────────────────────────────
+# 64B chunks; chan_id == sram_bank, so chans_per_line stays at 8 to keep
+# the FIFO labelling uniform with LD. DMC bus is hard-coded as a single
+# shared 1-DMC × 2-sub-chan pair in HW_system (not yaml-configurable).
+st_fifo_capacity_lines: 16
+st_chans_per_line:       8
+
+# ── LPU v2 PVPU path ────────────────────────────────────────────────────
+# Two DramSramFifo instances: input (4 lanes max = A even/odd + B even/odd)
+# and output (2 lanes = even/odd). One compute unit; per-stage launch
+# latency carried per pvpu_compute inst (see doc/pvpu/latency.md).
+# pvpu_in_chans / pvpu_out_chans also size pvpu_in_ports / pvpu_out_ports.
+pvpu_in_fifo_lines:    16
+pvpu_out_fifo_lines:   16
+pvpu_in_chans:          4
+pvpu_out_chans:         2
+pvpu_compute_ii:        1   # cycles per pvpu_compute issue (II = 1 = fully pipelined)
+
+# ── LPU v2 RS path ──────────────────────────────────────────────────────
+# Reshape unit is purely SRAM-resident; FIFO geometry (P, capacity_per_row)
+# is derived from data type in translators/rs.py. The only knob is the
+# SRAM port occupation per rs_read / rs_write.
+rs_cycle:               1
+
+# ── Unified SRAM (UnifiedMemory) topology ───────────────────────────────
+# Consumed by sim/hw_system.py at HW_system init: UnifiedMemory(
+#   sram_bank_num, sram_sub_bank_num, sram_row_num)
+sram_bank_num:          8
+sram_sub_bank_num:      4
+sram_row_num:        1024
+
+# ── MM unit topology ────────────────────────────────────────────────────
+# Sizes for mm_read/write_buffer / mm_read/write_channel arrays in HW_system.
+mm_ping_pong_level:     3
+mm_read_channel_count:  8   # 4 channels × 2 (ping-pong A/B)
+mm_write_channel_count: 1

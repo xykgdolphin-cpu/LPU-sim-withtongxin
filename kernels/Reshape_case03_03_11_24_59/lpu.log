@@ -1,0 +1,497 @@
+[RCore0] LPU Inst Number: 1  InitLpu: InitLPU_Num=1
+[RCore0] LPU Inst Number: 2  ProfilingStart: ProfilingStart_Num=1
+Inst Stat [RCore0]
+=== Instruction Statistics [RCore0] ===
+Total Instructions Executed: 209554376000
+RISCV Instructions: 209554216618
+LPU Instructions: 159382
+LPU Run Instructions: 0
+==============================
+[RCore0] LPU Inst Number: 3  ConfigLDBasic: ConfigLDBasic_Num=1, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 4  ConfigLDAxi: ConfigLDAxi_Num=1, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 5  ConfigLDStride: ConfigLDStride_Num=1, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 6  ConfigLDLoop: ConfigLDLoop_Num=1, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 7  RunLD: RunLD_Num=1,  src_addr=0x46000000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 8  ConfigRSShape: ConfigRSShape_Num=1,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 9  CoreSync: CoreSync_Num=1, target=0, executor=4, count=1
+[RCore0] LPU Inst Number: 10  CoreSync: CoreSync_Num=2, target=1, executor=4, count=0
+[RCore0] LPU Inst Number: 11  RunRS: RunRS_Num=1,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 12  ConfigSTAxi: ConfigSTAxi_Num=1, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 13  ConfigSTStride: ConfigSTStride_Num=1, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 14  ConfigSTLoop: ConfigSTLoop_Num=1, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 15  CoreSync: CoreSync_Num=3, target=4, executor=1, count=1
+[RCore0] LPU Inst Number: 16  RunST: RunST_Num=1,  src_addr=0x84000, bypass=0, dest_addr=0x47000000
+[RCore0] LPU Inst Number: 17  ConfigLDBasic: ConfigLDBasic_Num=2, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 18  ConfigLDAxi: ConfigLDAxi_Num=2, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 19  ConfigLDStride: ConfigLDStride_Num=2, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 20  ConfigLDLoop: ConfigLDLoop_Num=2, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 21  CoreSync: CoreSync_Num=4, target=4, executor=0, count=0
+[RCore0] LPU Inst Number: 22  RunLD: RunLD_Num=2,  src_addr=0x46004000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 23  ConfigRSShape: ConfigRSShape_Num=2,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 24  CoreSync: CoreSync_Num=5, target=0, executor=4, count=2
+[RCore0] LPU Inst Number: 25  CoreSync: CoreSync_Num=6, target=1, executor=4, count=0
+[RCore0] LPU Inst Number: 26  RunRS: RunRS_Num=2,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 27  ConfigSTAxi: ConfigSTAxi_Num=2, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 28  ConfigSTStride: ConfigSTStride_Num=2, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 29  ConfigSTLoop: ConfigSTLoop_Num=2, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 30  CoreSync: CoreSync_Num=7, target=4, executor=1, count=2
+[RCore0] LPU Inst Number: 31  RunST: RunST_Num=2,  src_addr=0x4000, bypass=0, dest_addr=0x47004000
+[RCore0] LPU Inst Number: 32  ConfigLDBasic: ConfigLDBasic_Num=3, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 33  ConfigLDAxi: ConfigLDAxi_Num=3, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 34  ConfigLDStride: ConfigLDStride_Num=3, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 35  ConfigLDLoop: ConfigLDLoop_Num=3, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 36  CoreSync: CoreSync_Num=8, target=4, executor=0, count=1
+[RCore0] LPU Inst Number: 37  RunLD: RunLD_Num=3,  src_addr=0x46008000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 38  ConfigRSShape: ConfigRSShape_Num=3,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 39  CoreSync: CoreSync_Num=9, target=0, executor=4, count=3
+[RCore0] LPU Inst Number: 40  CoreSync: CoreSync_Num=10, target=1, executor=4, count=1
+[RCore0] LPU Inst Number: 41  RunRS: RunRS_Num=3,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 42  ConfigSTAxi: ConfigSTAxi_Num=3, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 43  ConfigSTStride: ConfigSTStride_Num=3, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 44  ConfigSTLoop: ConfigSTLoop_Num=3, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 45  CoreSync: CoreSync_Num=11, target=4, executor=1, count=3
+[RCore0] LPU Inst Number: 46  RunST: RunST_Num=3,  src_addr=0x84000, bypass=0, dest_addr=0x47008000
+[RCore0] LPU Inst Number: 47  ConfigLDBasic: ConfigLDBasic_Num=4, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 48  ConfigLDAxi: ConfigLDAxi_Num=4, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 49  ConfigLDStride: ConfigLDStride_Num=4, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 50  ConfigLDLoop: ConfigLDLoop_Num=4, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 51  CoreSync: CoreSync_Num=12, target=4, executor=0, count=2
+[RCore0] LPU Inst Number: 52  RunLD: RunLD_Num=4,  src_addr=0x4600c000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 53  ConfigRSShape: ConfigRSShape_Num=4,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 54  CoreSync: CoreSync_Num=13, target=0, executor=4, count=4
+[RCore0] LPU Inst Number: 55  CoreSync: CoreSync_Num=14, target=1, executor=4, count=2
+[RCore0] LPU Inst Number: 56  RunRS: RunRS_Num=4,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 57  ConfigSTAxi: ConfigSTAxi_Num=4, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 58  ConfigSTStride: ConfigSTStride_Num=4, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 59  ConfigSTLoop: ConfigSTLoop_Num=4, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 60  CoreSync: CoreSync_Num=15, target=4, executor=1, count=4
+[RCore0] LPU Inst Number: 61  RunST: RunST_Num=4,  src_addr=0x4000, bypass=0, dest_addr=0x4700c000
+[RCore0] LPU Inst Number: 62  ConfigLDBasic: ConfigLDBasic_Num=5, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 63  ConfigLDAxi: ConfigLDAxi_Num=5, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 64  ConfigLDStride: ConfigLDStride_Num=5, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 65  ConfigLDLoop: ConfigLDLoop_Num=5, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 66  CoreSync: CoreSync_Num=16, target=4, executor=0, count=3
+[RCore0] LPU Inst Number: 67  RunLD: RunLD_Num=5,  src_addr=0x46010000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 68  ConfigRSShape: ConfigRSShape_Num=5,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 69  CoreSync: CoreSync_Num=17, target=0, executor=4, count=5
+[RCore0] LPU Inst Number: 70  CoreSync: CoreSync_Num=18, target=1, executor=4, count=3
+[RCore0] LPU Inst Number: 71  RunRS: RunRS_Num=5,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 72  ConfigSTAxi: ConfigSTAxi_Num=5, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 73  ConfigSTStride: ConfigSTStride_Num=5, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 74  ConfigSTLoop: ConfigSTLoop_Num=5, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 75  CoreSync: CoreSync_Num=19, target=4, executor=1, count=5
+[RCore0] LPU Inst Number: 76  RunST: RunST_Num=5,  src_addr=0x84000, bypass=0, dest_addr=0x47010000
+[RCore0] LPU Inst Number: 77  ConfigLDBasic: ConfigLDBasic_Num=6, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 78  ConfigLDAxi: ConfigLDAxi_Num=6, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 79  ConfigLDStride: ConfigLDStride_Num=6, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 80  ConfigLDLoop: ConfigLDLoop_Num=6, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 81  CoreSync: CoreSync_Num=20, target=4, executor=0, count=4
+[RCore0] LPU Inst Number: 82  RunLD: RunLD_Num=6,  src_addr=0x46014000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 83  ConfigRSShape: ConfigRSShape_Num=6,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 84  CoreSync: CoreSync_Num=21, target=0, executor=4, count=6
+[RCore0] LPU Inst Number: 85  CoreSync: CoreSync_Num=22, target=1, executor=4, count=4
+[RCore0] LPU Inst Number: 86  RunRS: RunRS_Num=6,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 87  ConfigSTAxi: ConfigSTAxi_Num=6, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 88  ConfigSTStride: ConfigSTStride_Num=6, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 89  ConfigSTLoop: ConfigSTLoop_Num=6, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 90  CoreSync: CoreSync_Num=23, target=4, executor=1, count=6
+[RCore0] LPU Inst Number: 91  RunST: RunST_Num=6,  src_addr=0x4000, bypass=0, dest_addr=0x47014000
+[RCore0] LPU Inst Number: 92  ConfigLDBasic: ConfigLDBasic_Num=7, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 93  ConfigLDAxi: ConfigLDAxi_Num=7, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 94  ConfigLDStride: ConfigLDStride_Num=7, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 95  ConfigLDLoop: ConfigLDLoop_Num=7, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 96  CoreSync: CoreSync_Num=24, target=4, executor=0, count=5
+[RCore0] LPU Inst Number: 97  RunLD: RunLD_Num=7,  src_addr=0x46018000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 98  ConfigRSShape: ConfigRSShape_Num=7,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 99  CoreSync: CoreSync_Num=25, target=0, executor=4, count=7
+[RCore0] LPU Inst Number: 100  CoreSync: CoreSync_Num=26, target=1, executor=4, count=5
+[RCore0] LPU Inst Number: 101  RunRS: RunRS_Num=7,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 102  ConfigSTAxi: ConfigSTAxi_Num=7, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 103  ConfigSTStride: ConfigSTStride_Num=7, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 104  ConfigSTLoop: ConfigSTLoop_Num=7, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 105  CoreSync: CoreSync_Num=27, target=4, executor=1, count=7
+[RCore0] LPU Inst Number: 106  RunST: RunST_Num=7,  src_addr=0x84000, bypass=0, dest_addr=0x47018000
+[RCore0] LPU Inst Number: 107  ConfigLDBasic: ConfigLDBasic_Num=8, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 108  ConfigLDAxi: ConfigLDAxi_Num=8, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 109  ConfigLDStride: ConfigLDStride_Num=8, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 110  ConfigLDLoop: ConfigLDLoop_Num=8, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 111  CoreSync: CoreSync_Num=28, target=4, executor=0, count=6
+[RCore0] LPU Inst Number: 112  RunLD: RunLD_Num=8,  src_addr=0x4601c000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 113  ConfigRSShape: ConfigRSShape_Num=8,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 114  CoreSync: CoreSync_Num=29, target=0, executor=4, count=8
+[RCore0] LPU Inst Number: 115  CoreSync: CoreSync_Num=30, target=1, executor=4, count=6
+[RCore0] LPU Inst Number: 116  RunRS: RunRS_Num=8,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 117  ConfigSTAxi: ConfigSTAxi_Num=8, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 118  ConfigSTStride: ConfigSTStride_Num=8, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 119  ConfigSTLoop: ConfigSTLoop_Num=8, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 120  CoreSync: CoreSync_Num=31, target=4, executor=1, count=8
+[RCore0] LPU Inst Number: 121  RunST: RunST_Num=8,  src_addr=0x4000, bypass=0, dest_addr=0x4701c000
+[RCore0] LPU Inst Number: 122  ConfigLDBasic: ConfigLDBasic_Num=9, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 123  ConfigLDAxi: ConfigLDAxi_Num=9, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 124  ConfigLDStride: ConfigLDStride_Num=9, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 125  ConfigLDLoop: ConfigLDLoop_Num=9, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 126  CoreSync: CoreSync_Num=32, target=4, executor=0, count=7
+[RCore0] LPU Inst Number: 127  RunLD: RunLD_Num=9,  src_addr=0x46020000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 128  ConfigRSShape: ConfigRSShape_Num=9,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 129  CoreSync: CoreSync_Num=33, target=0, executor=4, count=9
+[RCore0] LPU Inst Number: 130  CoreSync: CoreSync_Num=34, target=1, executor=4, count=7
+[RCore0] LPU Inst Number: 131  RunRS: RunRS_Num=9,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 132  ConfigSTAxi: ConfigSTAxi_Num=9, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 133  ConfigSTStride: ConfigSTStride_Num=9, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 134  ConfigSTLoop: ConfigSTLoop_Num=9, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 135  CoreSync: CoreSync_Num=35, target=4, executor=1, count=9
+[RCore0] LPU Inst Number: 136  RunST: RunST_Num=9,  src_addr=0x84000, bypass=0, dest_addr=0x47020000
+[RCore0] LPU Inst Number: 137  ConfigLDBasic: ConfigLDBasic_Num=10, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 138  ConfigLDAxi: ConfigLDAxi_Num=10, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 139  ConfigLDStride: ConfigLDStride_Num=10, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 140  ConfigLDLoop: ConfigLDLoop_Num=10, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 141  CoreSync: CoreSync_Num=36, target=4, executor=0, count=8
+[RCore0] LPU Inst Number: 142  RunLD: RunLD_Num=10,  src_addr=0x46024000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 143  ConfigRSShape: ConfigRSShape_Num=10,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 144  CoreSync: CoreSync_Num=37, target=0, executor=4, count=10
+[RCore0] LPU Inst Number: 145  CoreSync: CoreSync_Num=38, target=1, executor=4, count=8
+[RCore0] LPU Inst Number: 146  RunRS: RunRS_Num=10,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 147  ConfigSTAxi: ConfigSTAxi_Num=10, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 148  ConfigSTStride: ConfigSTStride_Num=10, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 149  ConfigSTLoop: ConfigSTLoop_Num=10, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 150  CoreSync: CoreSync_Num=39, target=4, executor=1, count=10
+[RCore0] LPU Inst Number: 151  RunST: RunST_Num=10,  src_addr=0x4000, bypass=0, dest_addr=0x47024000
+[RCore0] LPU Inst Number: 152  ConfigLDBasic: ConfigLDBasic_Num=11, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 153  ConfigLDAxi: ConfigLDAxi_Num=11, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 154  ConfigLDStride: ConfigLDStride_Num=11, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 155  ConfigLDLoop: ConfigLDLoop_Num=11, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 156  CoreSync: CoreSync_Num=40, target=4, executor=0, count=9
+[RCore0] LPU Inst Number: 157  RunLD: RunLD_Num=11,  src_addr=0x46028000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 158  ConfigRSShape: ConfigRSShape_Num=11,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 159  CoreSync: CoreSync_Num=41, target=0, executor=4, count=11
+[RCore0] LPU Inst Number: 160  CoreSync: CoreSync_Num=42, target=1, executor=4, count=9
+[RCore0] LPU Inst Number: 161  RunRS: RunRS_Num=11,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 162  ConfigSTAxi: ConfigSTAxi_Num=11, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 163  ConfigSTStride: ConfigSTStride_Num=11, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 164  ConfigSTLoop: ConfigSTLoop_Num=11, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 165  CoreSync: CoreSync_Num=43, target=4, executor=1, count=11
+[RCore0] LPU Inst Number: 166  RunST: RunST_Num=11,  src_addr=0x84000, bypass=0, dest_addr=0x47028000
+[RCore0] LPU Inst Number: 167  ConfigLDBasic: ConfigLDBasic_Num=12, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 168  ConfigLDAxi: ConfigLDAxi_Num=12, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 169  ConfigLDStride: ConfigLDStride_Num=12, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 170  ConfigLDLoop: ConfigLDLoop_Num=12, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 171  CoreSync: CoreSync_Num=44, target=4, executor=0, count=10
+[RCore0] LPU Inst Number: 172  RunLD: RunLD_Num=12,  src_addr=0x4602c000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 173  ConfigRSShape: ConfigRSShape_Num=12,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 174  CoreSync: CoreSync_Num=45, target=0, executor=4, count=12
+[RCore0] LPU Inst Number: 175  CoreSync: CoreSync_Num=46, target=1, executor=4, count=10
+[RCore0] LPU Inst Number: 176  RunRS: RunRS_Num=12,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 177  ConfigSTAxi: ConfigSTAxi_Num=12, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 178  ConfigSTStride: ConfigSTStride_Num=12, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 179  ConfigSTLoop: ConfigSTLoop_Num=12, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 180  CoreSync: CoreSync_Num=47, target=4, executor=1, count=12
+[RCore0] LPU Inst Number: 181  RunST: RunST_Num=12,  src_addr=0x4000, bypass=0, dest_addr=0x4702c000
+[RCore0] LPU Inst Number: 182  ConfigLDBasic: ConfigLDBasic_Num=13, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 183  ConfigLDAxi: ConfigLDAxi_Num=13, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 184  ConfigLDStride: ConfigLDStride_Num=13, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 185  ConfigLDLoop: ConfigLDLoop_Num=13, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 186  CoreSync: CoreSync_Num=48, target=4, executor=0, count=11
+[RCore0] LPU Inst Number: 187  RunLD: RunLD_Num=13,  src_addr=0x46030000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 188  ConfigRSShape: ConfigRSShape_Num=13,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 189  CoreSync: CoreSync_Num=49, target=0, executor=4, count=13
+[RCore0] LPU Inst Number: 190  CoreSync: CoreSync_Num=50, target=1, executor=4, count=11
+[RCore0] LPU Inst Number: 191  RunRS: RunRS_Num=13,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 192  ConfigSTAxi: ConfigSTAxi_Num=13, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 193  ConfigSTStride: ConfigSTStride_Num=13, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 194  ConfigSTLoop: ConfigSTLoop_Num=13, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 195  CoreSync: CoreSync_Num=51, target=4, executor=1, count=13
+[RCore0] LPU Inst Number: 196  RunST: RunST_Num=13,  src_addr=0x84000, bypass=0, dest_addr=0x47030000
+[RCore0] LPU Inst Number: 197  ConfigLDBasic: ConfigLDBasic_Num=14, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 198  ConfigLDAxi: ConfigLDAxi_Num=14, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 199  ConfigLDStride: ConfigLDStride_Num=14, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 200  ConfigLDLoop: ConfigLDLoop_Num=14, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 201  CoreSync: CoreSync_Num=52, target=4, executor=0, count=12
+[RCore0] LPU Inst Number: 202  RunLD: RunLD_Num=14,  src_addr=0x46034000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 203  ConfigRSShape: ConfigRSShape_Num=14,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 204  CoreSync: CoreSync_Num=53, target=0, executor=4, count=14
+[RCore0] LPU Inst Number: 205  CoreSync: CoreSync_Num=54, target=1, executor=4, count=12
+[RCore0] LPU Inst Number: 206  RunRS: RunRS_Num=14,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 207  ConfigSTAxi: ConfigSTAxi_Num=14, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 208  ConfigSTStride: ConfigSTStride_Num=14, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 209  ConfigSTLoop: ConfigSTLoop_Num=14, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 210  CoreSync: CoreSync_Num=55, target=4, executor=1, count=14
+[RCore0] LPU Inst Number: 211  RunST: RunST_Num=14,  src_addr=0x4000, bypass=0, dest_addr=0x47034000
+[RCore0] LPU Inst Number: 212  ConfigLDBasic: ConfigLDBasic_Num=15, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 213  ConfigLDAxi: ConfigLDAxi_Num=15, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 214  ConfigLDStride: ConfigLDStride_Num=15, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 215  ConfigLDLoop: ConfigLDLoop_Num=15, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 216  CoreSync: CoreSync_Num=56, target=4, executor=0, count=13
+[RCore0] LPU Inst Number: 217  RunLD: RunLD_Num=15,  src_addr=0x46038000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 218  ConfigRSShape: ConfigRSShape_Num=15,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 219  CoreSync: CoreSync_Num=57, target=0, executor=4, count=15
+[RCore0] LPU Inst Number: 220  CoreSync: CoreSync_Num=58, target=1, executor=4, count=13
+[RCore0] LPU Inst Number: 221  RunRS: RunRS_Num=15,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 222  ConfigSTAxi: ConfigSTAxi_Num=15, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 223  ConfigSTStride: ConfigSTStride_Num=15, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 224  ConfigSTLoop: ConfigSTLoop_Num=15, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 225  CoreSync: CoreSync_Num=59, target=4, executor=1, count=15
+[RCore0] LPU Inst Number: 226  RunST: RunST_Num=15,  src_addr=0x84000, bypass=0, dest_addr=0x47038000
+[RCore0] LPU Inst Number: 227  ConfigLDBasic: ConfigLDBasic_Num=16, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 228  ConfigLDAxi: ConfigLDAxi_Num=16, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 229  ConfigLDStride: ConfigLDStride_Num=16, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 230  ConfigLDLoop: ConfigLDLoop_Num=16, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 231  CoreSync: CoreSync_Num=60, target=4, executor=0, count=14
+[RCore0] LPU Inst Number: 232  RunLD: RunLD_Num=16,  src_addr=0x4603c000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 233  ConfigRSShape: ConfigRSShape_Num=16,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 234  CoreSync: CoreSync_Num=61, target=0, executor=4, count=16
+[RCore0] LPU Inst Number: 235  CoreSync: CoreSync_Num=62, target=1, executor=4, count=14
+[RCore0] LPU Inst Number: 236  RunRS: RunRS_Num=16,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 237  ConfigSTAxi: ConfigSTAxi_Num=16, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 238  ConfigSTStride: ConfigSTStride_Num=16, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 239  ConfigSTLoop: ConfigSTLoop_Num=16, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 240  CoreSync: CoreSync_Num=63, target=4, executor=1, count=16
+[RCore0] LPU Inst Number: 241  RunST: RunST_Num=16,  src_addr=0x4000, bypass=0, dest_addr=0x4703c000
+[RCore0] LPU Inst Number: 242  ConfigLDBasic: ConfigLDBasic_Num=17, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 243  ConfigLDAxi: ConfigLDAxi_Num=17, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 244  ConfigLDStride: ConfigLDStride_Num=17, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 245  ConfigLDLoop: ConfigLDLoop_Num=17, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 246  CoreSync: CoreSync_Num=64, target=4, executor=0, count=15
+[RCore0] LPU Inst Number: 247  RunLD: RunLD_Num=17,  src_addr=0x46040000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 248  ConfigRSShape: ConfigRSShape_Num=17,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 249  CoreSync: CoreSync_Num=65, target=0, executor=4, count=17
+[RCore0] LPU Inst Number: 250  CoreSync: CoreSync_Num=66, target=1, executor=4, count=15
+[RCore0] LPU Inst Number: 251  RunRS: RunRS_Num=17,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 252  ConfigSTAxi: ConfigSTAxi_Num=17, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 253  ConfigSTStride: ConfigSTStride_Num=17, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 254  ConfigSTLoop: ConfigSTLoop_Num=17, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 255  CoreSync: CoreSync_Num=67, target=4, executor=1, count=17
+[RCore0] LPU Inst Number: 256  RunST: RunST_Num=17,  src_addr=0x84000, bypass=0, dest_addr=0x47040000
+[RCore0] LPU Inst Number: 257  ConfigLDBasic: ConfigLDBasic_Num=18, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 258  ConfigLDAxi: ConfigLDAxi_Num=18, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 259  ConfigLDStride: ConfigLDStride_Num=18, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 260  ConfigLDLoop: ConfigLDLoop_Num=18, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 261  CoreSync: CoreSync_Num=68, target=4, executor=0, count=16
+[RCore0] LPU Inst Number: 262  RunLD: RunLD_Num=18,  src_addr=0x46044000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 263  ConfigRSShape: ConfigRSShape_Num=18,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 264  CoreSync: CoreSync_Num=69, target=0, executor=4, count=18
+[RCore0] LPU Inst Number: 265  CoreSync: CoreSync_Num=70, target=1, executor=4, count=16
+[RCore0] LPU Inst Number: 266  RunRS: RunRS_Num=18,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 267  ConfigSTAxi: ConfigSTAxi_Num=18, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 268  ConfigSTStride: ConfigSTStride_Num=18, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 269  ConfigSTLoop: ConfigSTLoop_Num=18, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 270  CoreSync: CoreSync_Num=71, target=4, executor=1, count=18
+[RCore0] LPU Inst Number: 271  RunST: RunST_Num=18,  src_addr=0x4000, bypass=0, dest_addr=0x47044000
+[RCore0] LPU Inst Number: 272  ConfigLDBasic: ConfigLDBasic_Num=19, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 273  ConfigLDAxi: ConfigLDAxi_Num=19, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 274  ConfigLDStride: ConfigLDStride_Num=19, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 275  ConfigLDLoop: ConfigLDLoop_Num=19, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 276  CoreSync: CoreSync_Num=72, target=4, executor=0, count=17
+[RCore0] LPU Inst Number: 277  RunLD: RunLD_Num=19,  src_addr=0x46048000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 278  ConfigRSShape: ConfigRSShape_Num=19,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 279  CoreSync: CoreSync_Num=73, target=0, executor=4, count=19
+[RCore0] LPU Inst Number: 280  CoreSync: CoreSync_Num=74, target=1, executor=4, count=17
+[RCore0] LPU Inst Number: 281  RunRS: RunRS_Num=19,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 282  ConfigSTAxi: ConfigSTAxi_Num=19, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 283  ConfigSTStride: ConfigSTStride_Num=19, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 284  ConfigSTLoop: ConfigSTLoop_Num=19, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 285  CoreSync: CoreSync_Num=75, target=4, executor=1, count=19
+[RCore0] LPU Inst Number: 286  RunST: RunST_Num=19,  src_addr=0x84000, bypass=0, dest_addr=0x47048000
+[RCore0] LPU Inst Number: 287  ConfigLDBasic: ConfigLDBasic_Num=20, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 288  ConfigLDAxi: ConfigLDAxi_Num=20, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 289  ConfigLDStride: ConfigLDStride_Num=20, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 290  ConfigLDLoop: ConfigLDLoop_Num=20, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 291  CoreSync: CoreSync_Num=76, target=4, executor=0, count=18
+[RCore0] LPU Inst Number: 292  RunLD: RunLD_Num=20,  src_addr=0x4604c000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 293  ConfigRSShape: ConfigRSShape_Num=20,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 294  CoreSync: CoreSync_Num=77, target=0, executor=4, count=20
+[RCore0] LPU Inst Number: 295  CoreSync: CoreSync_Num=78, target=1, executor=4, count=18
+[RCore0] LPU Inst Number: 296  RunRS: RunRS_Num=20,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 297  ConfigSTAxi: ConfigSTAxi_Num=20, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 298  ConfigSTStride: ConfigSTStride_Num=20, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 299  ConfigSTLoop: ConfigSTLoop_Num=20, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 300  CoreSync: CoreSync_Num=79, target=4, executor=1, count=20
+[RCore0] LPU Inst Number: 301  RunST: RunST_Num=20,  src_addr=0x4000, bypass=0, dest_addr=0x4704c000
+[RCore0] LPU Inst Number: 302  ConfigLDBasic: ConfigLDBasic_Num=21, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 303  ConfigLDAxi: ConfigLDAxi_Num=21, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 304  ConfigLDStride: ConfigLDStride_Num=21, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 305  ConfigLDLoop: ConfigLDLoop_Num=21, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 306  CoreSync: CoreSync_Num=80, target=4, executor=0, count=19
+[RCore0] LPU Inst Number: 307  RunLD: RunLD_Num=21,  src_addr=0x46050000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 308  ConfigRSShape: ConfigRSShape_Num=21,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 309  CoreSync: CoreSync_Num=81, target=0, executor=4, count=21
+[RCore0] LPU Inst Number: 310  CoreSync: CoreSync_Num=82, target=1, executor=4, count=19
+[RCore0] LPU Inst Number: 311  RunRS: RunRS_Num=21,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 312  ConfigSTAxi: ConfigSTAxi_Num=21, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 313  ConfigSTStride: ConfigSTStride_Num=21, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 314  ConfigSTLoop: ConfigSTLoop_Num=21, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 315  CoreSync: CoreSync_Num=83, target=4, executor=1, count=21
+[RCore0] LPU Inst Number: 316  RunST: RunST_Num=21,  src_addr=0x84000, bypass=0, dest_addr=0x47050000
+[RCore0] LPU Inst Number: 317  ConfigLDBasic: ConfigLDBasic_Num=22, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 318  ConfigLDAxi: ConfigLDAxi_Num=22, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 319  ConfigLDStride: ConfigLDStride_Num=22, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 320  ConfigLDLoop: ConfigLDLoop_Num=22, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 321  CoreSync: CoreSync_Num=84, target=4, executor=0, count=20
+[RCore0] LPU Inst Number: 322  RunLD: RunLD_Num=22,  src_addr=0x46054000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 323  ConfigRSShape: ConfigRSShape_Num=22,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 324  CoreSync: CoreSync_Num=85, target=0, executor=4, count=22
+[RCore0] LPU Inst Number: 325  CoreSync: CoreSync_Num=86, target=1, executor=4, count=20
+[RCore0] LPU Inst Number: 326  RunRS: RunRS_Num=22,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 327  ConfigSTAxi: ConfigSTAxi_Num=22, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 328  ConfigSTStride: ConfigSTStride_Num=22, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 329  ConfigSTLoop: ConfigSTLoop_Num=22, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 330  CoreSync: CoreSync_Num=87, target=4, executor=1, count=22
+[RCore0] LPU Inst Number: 331  RunST: RunST_Num=22,  src_addr=0x4000, bypass=0, dest_addr=0x47054000
+[RCore0] LPU Inst Number: 332  ConfigLDBasic: ConfigLDBasic_Num=23, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 333  ConfigLDAxi: ConfigLDAxi_Num=23, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 334  ConfigLDStride: ConfigLDStride_Num=23, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 335  ConfigLDLoop: ConfigLDLoop_Num=23, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 336  CoreSync: CoreSync_Num=88, target=4, executor=0, count=21
+[RCore0] LPU Inst Number: 337  RunLD: RunLD_Num=23,  src_addr=0x46058000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 338  ConfigRSShape: ConfigRSShape_Num=23,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 339  CoreSync: CoreSync_Num=89, target=0, executor=4, count=23
+[RCore0] LPU Inst Number: 340  CoreSync: CoreSync_Num=90, target=1, executor=4, count=21
+[RCore0] LPU Inst Number: 341  RunRS: RunRS_Num=23,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 342  ConfigSTAxi: ConfigSTAxi_Num=23, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 343  ConfigSTStride: ConfigSTStride_Num=23, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 344  ConfigSTLoop: ConfigSTLoop_Num=23, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 345  CoreSync: CoreSync_Num=91, target=4, executor=1, count=23
+[RCore0] LPU Inst Number: 346  RunST: RunST_Num=23,  src_addr=0x84000, bypass=0, dest_addr=0x47058000
+[RCore0] LPU Inst Number: 347  ConfigLDBasic: ConfigLDBasic_Num=24, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 348  ConfigLDAxi: ConfigLDAxi_Num=24, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 349  ConfigLDStride: ConfigLDStride_Num=24, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 350  ConfigLDLoop: ConfigLDLoop_Num=24, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 351  CoreSync: CoreSync_Num=92, target=4, executor=0, count=22
+[RCore0] LPU Inst Number: 352  RunLD: RunLD_Num=24,  src_addr=0x4605c000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 353  ConfigRSShape: ConfigRSShape_Num=24,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 354  CoreSync: CoreSync_Num=93, target=0, executor=4, count=24
+[RCore0] LPU Inst Number: 355  CoreSync: CoreSync_Num=94, target=1, executor=4, count=22
+[RCore0] LPU Inst Number: 356  RunRS: RunRS_Num=24,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 357  ConfigSTAxi: ConfigSTAxi_Num=24, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 358  ConfigSTStride: ConfigSTStride_Num=24, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 359  ConfigSTLoop: ConfigSTLoop_Num=24, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 360  CoreSync: CoreSync_Num=95, target=4, executor=1, count=24
+[RCore0] LPU Inst Number: 361  RunST: RunST_Num=24,  src_addr=0x4000, bypass=0, dest_addr=0x4705c000
+[RCore0] LPU Inst Number: 362  ConfigLDBasic: ConfigLDBasic_Num=25, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 363  ConfigLDAxi: ConfigLDAxi_Num=25, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 364  ConfigLDStride: ConfigLDStride_Num=25, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 365  ConfigLDLoop: ConfigLDLoop_Num=25, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 366  CoreSync: CoreSync_Num=96, target=4, executor=0, count=23
+[RCore0] LPU Inst Number: 367  RunLD: RunLD_Num=25,  src_addr=0x46060000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 368  ConfigRSShape: ConfigRSShape_Num=25,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 369  CoreSync: CoreSync_Num=97, target=0, executor=4, count=25
+[RCore0] LPU Inst Number: 370  CoreSync: CoreSync_Num=98, target=1, executor=4, count=23
+[RCore0] LPU Inst Number: 371  RunRS: RunRS_Num=25,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 372  ConfigSTAxi: ConfigSTAxi_Num=25, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 373  ConfigSTStride: ConfigSTStride_Num=25, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 374  ConfigSTLoop: ConfigSTLoop_Num=25, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 375  CoreSync: CoreSync_Num=99, target=4, executor=1, count=25
+[RCore0] LPU Inst Number: 376  RunST: RunST_Num=25,  src_addr=0x84000, bypass=0, dest_addr=0x47060000
+[RCore0] LPU Inst Number: 377  ConfigLDBasic: ConfigLDBasic_Num=26, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 378  ConfigLDAxi: ConfigLDAxi_Num=26, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 379  ConfigLDStride: ConfigLDStride_Num=26, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 380  ConfigLDLoop: ConfigLDLoop_Num=26, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 381  CoreSync: CoreSync_Num=100, target=4, executor=0, count=24
+[RCore0] LPU Inst Number: 382  RunLD: RunLD_Num=26,  src_addr=0x46064000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 383  ConfigRSShape: ConfigRSShape_Num=26,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 384  CoreSync: CoreSync_Num=101, target=0, executor=4, count=26
+[RCore0] LPU Inst Number: 385  CoreSync: CoreSync_Num=102, target=1, executor=4, count=24
+[RCore0] LPU Inst Number: 386  RunRS: RunRS_Num=26,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 387  ConfigSTAxi: ConfigSTAxi_Num=26, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 388  ConfigSTStride: ConfigSTStride_Num=26, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 389  ConfigSTLoop: ConfigSTLoop_Num=26, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 390  CoreSync: CoreSync_Num=103, target=4, executor=1, count=26
+[RCore0] LPU Inst Number: 391  RunST: RunST_Num=26,  src_addr=0x4000, bypass=0, dest_addr=0x47064000
+[RCore0] LPU Inst Number: 392  ConfigLDBasic: ConfigLDBasic_Num=27, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 393  ConfigLDAxi: ConfigLDAxi_Num=27, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 394  ConfigLDStride: ConfigLDStride_Num=27, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 395  ConfigLDLoop: ConfigLDLoop_Num=27, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 396  CoreSync: CoreSync_Num=104, target=4, executor=0, count=25
+[RCore0] LPU Inst Number: 397  RunLD: RunLD_Num=27,  src_addr=0x46068000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 398  ConfigRSShape: ConfigRSShape_Num=27,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 399  CoreSync: CoreSync_Num=105, target=0, executor=4, count=27
+[RCore0] LPU Inst Number: 400  CoreSync: CoreSync_Num=106, target=1, executor=4, count=25
+[RCore0] LPU Inst Number: 401  RunRS: RunRS_Num=27,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 402  ConfigSTAxi: ConfigSTAxi_Num=27, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 403  ConfigSTStride: ConfigSTStride_Num=27, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 404  ConfigSTLoop: ConfigSTLoop_Num=27, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 405  CoreSync: CoreSync_Num=107, target=4, executor=1, count=27
+[RCore0] LPU Inst Number: 406  RunST: RunST_Num=27,  src_addr=0x84000, bypass=0, dest_addr=0x47068000
+[RCore0] LPU Inst Number: 407  ConfigLDBasic: ConfigLDBasic_Num=28, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 408  ConfigLDAxi: ConfigLDAxi_Num=28, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 409  ConfigLDStride: ConfigLDStride_Num=28, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 410  ConfigLDLoop: ConfigLDLoop_Num=28, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 411  CoreSync: CoreSync_Num=108, target=4, executor=0, count=26
+[RCore0] LPU Inst Number: 412  RunLD: RunLD_Num=28,  src_addr=0x4606c000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 413  ConfigRSShape: ConfigRSShape_Num=28,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 414  CoreSync: CoreSync_Num=109, target=0, executor=4, count=28
+[RCore0] LPU Inst Number: 415  CoreSync: CoreSync_Num=110, target=1, executor=4, count=26
+[RCore0] LPU Inst Number: 416  RunRS: RunRS_Num=28,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 417  ConfigSTAxi: ConfigSTAxi_Num=28, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 418  ConfigSTStride: ConfigSTStride_Num=28, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 419  ConfigSTLoop: ConfigSTLoop_Num=28, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 420  CoreSync: CoreSync_Num=111, target=4, executor=1, count=28
+[RCore0] LPU Inst Number: 421  RunST: RunST_Num=28,  src_addr=0x4000, bypass=0, dest_addr=0x4706c000
+[RCore0] LPU Inst Number: 422  ConfigLDBasic: ConfigLDBasic_Num=29, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 423  ConfigLDAxi: ConfigLDAxi_Num=29, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 424  ConfigLDStride: ConfigLDStride_Num=29, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 425  ConfigLDLoop: ConfigLDLoop_Num=29, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 426  CoreSync: CoreSync_Num=112, target=4, executor=0, count=27
+[RCore0] LPU Inst Number: 427  RunLD: RunLD_Num=29,  src_addr=0x46070000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 428  ConfigRSShape: ConfigRSShape_Num=29,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 429  CoreSync: CoreSync_Num=113, target=0, executor=4, count=29
+[RCore0] LPU Inst Number: 430  CoreSync: CoreSync_Num=114, target=1, executor=4, count=27
+[RCore0] LPU Inst Number: 431  RunRS: RunRS_Num=29,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 432  ConfigSTAxi: ConfigSTAxi_Num=29, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 433  ConfigSTStride: ConfigSTStride_Num=29, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 434  ConfigSTLoop: ConfigSTLoop_Num=29, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 435  CoreSync: CoreSync_Num=115, target=4, executor=1, count=29
+[RCore0] LPU Inst Number: 436  RunST: RunST_Num=29,  src_addr=0x84000, bypass=0, dest_addr=0x47070000
+[RCore0] LPU Inst Number: 437  ConfigLDBasic: ConfigLDBasic_Num=30, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 438  ConfigLDAxi: ConfigLDAxi_Num=30, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 439  ConfigLDStride: ConfigLDStride_Num=30, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 440  ConfigLDLoop: ConfigLDLoop_Num=30, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 441  CoreSync: CoreSync_Num=116, target=4, executor=0, count=28
+[RCore0] LPU Inst Number: 442  RunLD: RunLD_Num=30,  src_addr=0x46074000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 443  ConfigRSShape: ConfigRSShape_Num=30,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 444  CoreSync: CoreSync_Num=117, target=0, executor=4, count=30
+[RCore0] LPU Inst Number: 445  CoreSync: CoreSync_Num=118, target=1, executor=4, count=28
+[RCore0] LPU Inst Number: 446  RunRS: RunRS_Num=30,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 447  ConfigSTAxi: ConfigSTAxi_Num=30, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 448  ConfigSTStride: ConfigSTStride_Num=30, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 449  ConfigSTLoop: ConfigSTLoop_Num=30, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 450  CoreSync: CoreSync_Num=119, target=4, executor=1, count=30
+[RCore0] LPU Inst Number: 451  RunST: RunST_Num=30,  src_addr=0x4000, bypass=0, dest_addr=0x47074000
+[RCore0] LPU Inst Number: 452  ConfigLDBasic: ConfigLDBasic_Num=31, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 453  ConfigLDAxi: ConfigLDAxi_Num=31, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 454  ConfigLDStride: ConfigLDStride_Num=31, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 455  ConfigLDLoop: ConfigLDLoop_Num=31, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 456  CoreSync: CoreSync_Num=120, target=4, executor=0, count=29
+[RCore0] LPU Inst Number: 457  RunLD: RunLD_Num=31,  src_addr=0x46078000, dest_addr=0x80000, bypass=0
+[RCore0] LPU Inst Number: 458  ConfigRSShape: ConfigRSShape_Num=31,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 459  CoreSync: CoreSync_Num=121, target=0, executor=4, count=31
+[RCore0] LPU Inst Number: 460  CoreSync: CoreSync_Num=122, target=1, executor=4, count=29
+[RCore0] LPU Inst Number: 461  RunRS: RunRS_Num=31,  src_addr=0x80000, dest_addr=0x84000
+[RCore0] LPU Inst Number: 462  ConfigSTAxi: ConfigSTAxi_Num=31, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 463  ConfigSTStride: ConfigSTStride_Num=31, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 464  ConfigSTLoop: ConfigSTLoop_Num=31, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 465  CoreSync: CoreSync_Num=123, target=4, executor=1, count=31
+[RCore0] LPU Inst Number: 466  RunST: RunST_Num=31,  src_addr=0x84000, bypass=0, dest_addr=0x47078000
+[RCore0] LPU Inst Number: 467  ConfigLDBasic: ConfigLDBasic_Num=32, fill_const=0, const_value=0
+[RCore0] LPU Inst Number: 468  ConfigLDAxi: ConfigLDAxi_Num=32, arqos=0, arcache=0, arprot=0
+[RCore0] LPU Inst Number: 469  ConfigLDStride: ConfigLDStride_Num=32, src_stride1=256, dest_stride1=256, src_stride2=16384, dest_stride2=16384, src_stride3=524288, dest_stride3=16384
+[RCore0] LPU Inst Number: 470  ConfigLDLoop: ConfigLDLoop_Num=32, loop1=63, loop2=0, loop3=0, length1d=255
+[RCore0] LPU Inst Number: 471  CoreSync: CoreSync_Num=124, target=4, executor=0, count=30
+[RCore0] LPU Inst Number: 472  RunLD: RunLD_Num=32,  src_addr=0x4607c000, dest_addr=0x0, bypass=0
+[RCore0] LPU Inst Number: 473  ConfigRSShape: ConfigRSShape_Num=32,  K=127, M=63, data_type=1, dest_addr=0x0
+[RCore0] LPU Inst Number: 474  CoreSync: CoreSync_Num=125, target=0, executor=4, count=32
+[RCore0] LPU Inst Number: 475  CoreSync: CoreSync_Num=126, target=1, executor=4, count=30
+[RCore0] LPU Inst Number: 476  RunRS: RunRS_Num=32,  src_addr=0x0, dest_addr=0x4000
+[RCore0] LPU Inst Number: 477  ConfigSTAxi: ConfigSTAxi_Num=32, awqos=0, awcache=0, awprot=0
+[RCore0] LPU Inst Number: 478  ConfigSTStride: ConfigSTStride_Num=32, src_stride1=128, dest_stride1=128, src_stride2=16384, dest_stride2=16384, src_stride3=16384, dest_stride3=524288
+[RCore0] LPU Inst Number: 479  ConfigSTLoop: ConfigSTLoop_Num=32, loop1=127, loop2=0, loop3=0, length1d=127
+[RCore0] LPU Inst Number: 480  CoreSync: CoreSync_Num=127, target=4, executor=1, count=32
+[RCore0] LPU Inst Number: 481  RunST: RunST_Num=32,  src_addr=0x4000, bypass=0, dest_addr=0x4707c000
+[RCore0] LPU Inst Number: 482  ProfilingEnd: ProfilingEnd_Num=1
+Inst Stat [RCore0]
+=== Instruction Statistics [RCore0] ===
+Total Instructions Executed: 209563688870
+RISCV Instructions: 209563529008
+LPU Instructions: 159862
+LPU Run Instructions: 96
+==============================
+[RCore0] LPU Inst Number: 483  LpuFence: LpuFence_Num=1
